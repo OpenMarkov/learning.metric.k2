@@ -2,6 +2,7 @@ package org.openmarkov.learning.metric.k2;
 
 
 import org.openmarkov.core.exception.NotEnoughMemoryException;
+import org.openmarkov.core.learning.metric.annotation.MetricType;
 import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.learning.metric.bayesian.BayesianMetric;
 
@@ -12,6 +13,7 @@ import org.openmarkov.learning.metric.bayesian.BayesianMetric;
  * @author fjdiez
  * @version 1.0
  * @since OpenMarkov 1.0 */
+@MetricType(name = "K2")
 public class K2Metric extends BayesianMetric {
     
     //Constructor
