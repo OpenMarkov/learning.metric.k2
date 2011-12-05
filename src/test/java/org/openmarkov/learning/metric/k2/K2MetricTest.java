@@ -56,7 +56,7 @@ public class K2MetricTest {
 
 	@Test
 	public void testScores() {
-	    assertEquals(expectedScore, metric.getScore(), maxError);	    
+	    assertEquals(expectedScore, metric.score(), maxError);	    
 	}
 
 	@Test
