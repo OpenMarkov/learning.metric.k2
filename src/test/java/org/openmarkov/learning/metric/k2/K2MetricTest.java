@@ -46,7 +46,8 @@ public class K2MetricTest {
             variableIndex.add(new Integer(i));
         }
         
-        metric = new K2Metric(probNet, database.getCases());
+        metric = new K2Metric();
+        metric.init (probNet, database.getCases());
         
         if (pNESupport == null) {
             this.pNESupport = new PNESupport(probNet, false);

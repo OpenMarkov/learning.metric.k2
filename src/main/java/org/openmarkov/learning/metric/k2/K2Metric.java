@@ -1,8 +1,6 @@
 package org.openmarkov.learning.metric.k2;
 
 
-import org.openmarkov.core.exception.NotEnoughMemoryException;
-import org.openmarkov.core.model.network.ProbNet;
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.annotation.MetricType;
 import org.openmarkov.learning.metric.bayesian.BayesianMetric;
 
@@ -23,8 +21,7 @@ public class K2Metric extends BayesianMetric {
      * @param cases <code>double[][]</code> database cases.
      * @throws openmarkov.exceptions.NotEnoughMemoryException
      */
-    public K2Metric(ProbNet probNet, int[][] cases) 
-            throws NotEnoughMemoryException {
-        super(probNet, cases, 1);
+    public K2Metric() {
+        super(1);
     }
 }
