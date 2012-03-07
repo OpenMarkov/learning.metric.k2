@@ -34,8 +34,6 @@ public class K2MetricTest {
 	
 	K2Metric metric;
 	
-	private PNESupport pNESupport;
-	
 	private String dbFilename = "/learnTestDataBase.dbc";
 	
     private final double maxError                  = 1E-6;
@@ -80,8 +78,7 @@ public class K2MetricTest {
 		AddLinkEdit auxiliarEdition = new AddLinkEdit(probNet,
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
 
-		pNESupport.announceEdit(auxiliarEdition);
-        pNESupport.doEdit(auxiliarEdition);
+		probNet.doEdit(auxiliarEdition);
         
 		InvertLinkEdit edition = new InvertLinkEdit(probNet, 
 				probNet.getVariable("E"), probNet.getVariable("D"), true);
@@ -93,8 +90,7 @@ public class K2MetricTest {
 		AddLinkEdit auxiliarEdition = new AddLinkEdit(probNet, 
 				probNet.getVariable("D"), probNet.getVariable("E"), true);
 		
-		pNESupport.announceEdit(auxiliarEdition);
-        pNESupport.doEdit(auxiliarEdition);
+		probNet.doEdit(auxiliarEdition);
         
 		RemoveLinkEdit edition = new RemoveLinkEdit(probNet, 
 				probNet.getVariable("D"), probNet.getVariable("E"), true);
