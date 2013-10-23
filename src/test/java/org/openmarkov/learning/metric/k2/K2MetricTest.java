@@ -14,6 +14,7 @@ package org.openmarkov.learning.metric.k2;
 import static org.junit.Assert.assertEquals;
 
 import java.util.ArrayList;
+import java.util.List;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -52,13 +53,13 @@ public class K2MetricTest {
         {
             probNet.addProbNode (variable, NodeType.CHANCE);
         }        
-        ArrayList<Integer> variableIndex = new ArrayList<Integer>();
+        List<Integer> variableIndex = new ArrayList<Integer>();
         for (int i = 0; i < probNet.getNumNodes(); i++){
             variableIndex.add(new Integer(i));
         }
         
         metric = new K2Metric();
-        metric.init (probNet, database.getCases());
+        metric.init (probNet, database);
 	}
 
 	@Test
