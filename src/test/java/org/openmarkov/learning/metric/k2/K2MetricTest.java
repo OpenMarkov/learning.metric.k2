@@ -51,7 +51,7 @@ public class K2MetricTest {
         
         for(Variable variable: database.getVariables ())
         {
-            probNet.addProbNode (variable, NodeType.CHANCE);
+            probNet.addNode (variable, NodeType.CHANCE);
         }        
         List<Integer> variableIndex = new ArrayList<Integer>();
         for (int i = 0; i < probNet.getNumNodes(); i++){
