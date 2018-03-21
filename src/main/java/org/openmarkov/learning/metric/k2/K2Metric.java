@@ -7,25 +7,27 @@
 
 package org.openmarkov.learning.metric.k2;
 
-
 import org.openmarkov.learning.algorithm.scoreAndSearch.metric.annotation.MetricType;
 import org.openmarkov.learning.metric.bayesian.BayesianMetric;
 
-/** This class implements the K2 metric. Note that the K2 metric is
+/**
+ * This class implements the K2 metric. Note that the K2 metric is
  * exactly the BayesianMetric with parameter alpha set to 1.
+ *
  * @author joliva
  * @author manuel
  * @author fjdiez
  * @version 1.0
- * @since OpenMarkov 1.0 */
-@MetricType(name = "K2")
-public class K2Metric extends BayesianMetric {
-    
-    //Constructor
-    /**
-     * After constructing the metric, we evaluate the given net.
-     */
-    public K2Metric() {
-        super(1);
-    }
+ * @since OpenMarkov 1.0
+ */
+@MetricType(name = "K2") public class K2Metric extends BayesianMetric {
+
+	//Constructor
+
+	/**
+	 * After constructing the metric, we evaluate the given net.
+	 */
+	public K2Metric() {
+		super(1);
+	}
 }
