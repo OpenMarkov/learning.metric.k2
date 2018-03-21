@@ -24,9 +24,6 @@ public class K2Metric extends BayesianMetric {
     //Constructor
     /**
      * After constructing the metric, we evaluate the given net.
-     * @param probNet <code>ProbNet</code> to evaluate.
-     * @param cases <code>double[][]</code> database cases.
-     * @throws openmarkov.exceptions.NotEnoughMemoryException
      */
     public K2Metric() {
         super(1);
